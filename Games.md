@@ -1,3 +1,12 @@
+DLSSTweaks should work fine with the majority of games that support DLSS2, as long as our DLL is being loaded in (should see a dlsstweaks.log file being created) then in majority of cases the quality level & preset tweaks should work fine.
+
+(if you find any title which is unable to load in our DLL please let me know in the issues section!)
+
+However some titles are known to have issues with ForceDLAA for whatever reasons, lists of titles that users have reported ForceDLAA working/not working are below, if you try a game that isn't mentioned here please let me know the results in the issues page and I'll keep the list updated.
+
+**NOT RECOMMENDED FOR ONLINE GAMES**  
+The way the hook works is similar to how some game cheats modify games, it's very likely to be picked up by most anti-cheats.
+
 ### Titles reported to work with ForceDLAA
 - Dying Light 2
 - Shadow of the Tomb Raider
