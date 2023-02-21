@@ -38,7 +38,7 @@ Some titles listed here might also have native DLAA support already, but you can
 ### Titles that may have issues with DLAA
 - Mortal Shell
 - Minecraft Bedrock Edition (DLAA causes screen cut in half - may have launch issues with 0.123.10+)
-- Crysis 3 Remastered
+- Crysis 3 Remastered (works with 0.99 scale, but 1.00 causes render issues)
 - Monster Hunter Rise (game has native DLAA option, but forcing with ForceDLAA causes issues - the rest of DLSSTweaks tweaks should be fine)
 
 Scaling & DLSS3.1 preset overrides may still work fine in the titles above.
