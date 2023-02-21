@@ -1,4 +1,4 @@
-### Titles known to hopefully work with ForceDLAA:
+### Titles reported to work with ForceDLAA
 - Dying Light 2
 - Shadow of the Tomb Raider
 - Judgment
@@ -25,7 +25,7 @@ UE4 games usually include two EXEs, one for the main game, and one that simply l
 
 Some titles listed here might also have native DLAA support already, but you can still tweak scaling ratios/DLSS3.1 presets for those using DLSSTweaks.
 
-### Titles that may have issues with DLAA:
+### Titles that may have issues with DLAA
 - Mortal Shell
 - Minecraft Bedrock Edition (DLAA causes screen cut in half - may have launch issues with 0.123.10+)
 - Crysis 3 Remastered
