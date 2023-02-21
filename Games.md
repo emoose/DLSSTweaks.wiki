@@ -29,6 +29,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 - Metro Exodus Enhanced Edition (may need rename to `XInput1_3.dll` or `XInput9_1_0.dll`)
 - Assetto Corsa Competizione (UE4)
 - Returnal (UE4)
+- Hellblade: Senua's Sacrifice (UE4)
 
 UE4 games usually include two EXEs, one for the main game, and one that simply launches the main game - the DLL usually needs to be placed next to main game EXE. (normally found inside a `[gameName]\Binaries\Win64\` folder)
 
