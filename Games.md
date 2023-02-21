@@ -1,4 +1,4 @@
-DLSSTweaks should work fine with the majority of games that support DLSS2, as long as our DLL is being loaded in (should see a dlsstweaks.log file being created) then in most cases the quality level & preset tweaks should work fine.
+DLSSTweaks should work fine with the majority of games that support DLSS2+, as long as our DLL is being loaded in (should see a dlsstweaks.log file being created) then in most cases the quality level & preset tweaks should work fine.
 
 (if you find any title which is unable to load in our DLL please let me know in the issues section!)
 
