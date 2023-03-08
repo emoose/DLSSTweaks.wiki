@@ -33,10 +33,14 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 - Atomic Heart (UE4)
 - [prboom-rt](https://github.com/sultim-t/prboom-plus-rt/releases), [quake-rt](https://github.com/sultim-t/vkquake-rt/releases) & [hl1-rt](https://github.com/sultim-t/xash-rt/releases) (rename to `winmm.dll`, requires `RayTracedGL1-DLSS` to be setup first)
 - No Man's Sky (rename to `XInput9_1_0.dll`)
+- Mount & Blade II: Bannerlord (SP / MP-without-anticheat only)
 
 UE4 games usually include two EXEs, one for the main game, and one that simply launches the main game - the DLL usually needs to be placed next to main game EXE. (normally found inside a `[gameName]\Binaries\Win64\` folder)
 
-Some titles listed here might also have native DLAA support already, but you can still tweak scaling ratios/DLSS3.1 presets for those using DLSSTweaks.
+Some titles listed here might already have native DLAA support, but you can still tweak scaling ratios/DLSS3.1 presets for those using DLSSTweaks.
+
+This list almost entirely comes from user reports, and support may regress between different DLSSTweaks versions.  
+If you find a working game that isn't listed here, or a game listed here that no longer appears to work, please let us know on the [issue tracker](https://github.com/emoose/DLSSTweaks/issues)!
 
 ### Titles that may have issues with DLAA
 - Mortal Shell
@@ -45,5 +49,3 @@ Some titles listed here might also have native DLAA support already, but you can
 - Monster Hunter Rise (game has native DLAA option, but forcing with ForceDLAA causes issues - the rest of DLSSTweaks tweaks should be fine)
 
 Scaling & DLSS3.1 preset overrides may still work fine in the titles above.
-
-If you try out any game that isn't mentioned here please let us know how it went on the [issue tracker](https://github.com/emoose/DLSSTweaks/issues)!
