@@ -29,7 +29,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 - Metro Exodus Enhanced Edition (may need rename to `XInput1_3.dll` or `XInput9_1_0.dll`)
 - Assetto Corsa Competizione (UE4)
 - Returnal (UE4)
-- Hellblade: Senua's Sacrifice (UE4) (may need rename to `XInput1_3.dll`)
+- [Hellblade: Senua's Sacrifice](https://github.com/emoose/DLSSTweaks/issues/21) (UE4) (may need rename to `XInput1_3.dll`)
 - Atomic Heart (UE4)
 - [prboom-rt](https://github.com/sultim-t/prboom-plus-rt/releases), [quake-rt](https://github.com/sultim-t/vkquake-rt/releases) & [hl1-rt](https://github.com/sultim-t/xash-rt/releases) (rename to `winmm.dll`, requires `RayTracedGL1-DLSS` to be setup first)
 - [No Man's Sky](https://github.com/emoose/DLSSTweaks/issues/27) (rename to `XInput9_1_0.dll`)
