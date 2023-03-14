@@ -7,6 +7,7 @@ However some titles are known to have issues with ForceDLAA, lists of titles tha
 **NOT RECOMMENDED FOR ONLINE GAMES**  
 The way the hook works is similar to how some game cheats modify games, it's very likely to be picked up by most anti-cheats.
 
+---
 ### Titles reported to work with ForceDLAA
 Note: games in this section were mostly tested with DLSSTweaks **0.123.XX**.  
 0.200 changed a lot of how DLSSTweaks works though, one major change is that `nvngx.dll` can usually be used to load in our tweaks, instead of needing to rename the DLL per-game.
@@ -48,6 +49,7 @@ Some titles listed here might already have native DLAA support, but you can stil
 This list almost entirely comes from user reports, and support may regress between different DLSSTweaks versions.  
 If you find a working game that isn't listed here, or a game listed here that no longer appears to work, please let us know on the [issue tracker](https://github.com/emoose/DLSSTweaks/issues)!
 
+---
 ### Titles that may have issues with DLAA
 - Mortal Shell
 - Minecraft Bedrock Edition (DLAA causes screen cut in half, WinStore game so dlsstweaks.log file likely won't be created, can check if it's loaded by toggling the `OverrideDlssHud` setting)
