@@ -8,6 +8,11 @@ However some titles are known to have issues with ForceDLAA, lists of titles tha
 The way the hook works is similar to how some game cheats modify games, it's very likely to be picked up by most anti-cheats.
 
 ### Titles reported to work with ForceDLAA
+Note: games in this section were mostly tested with DLSSTweaks **0.123.XX**.  
+0.200 changed a lot of how DLSSTweaks works though, one major change is that `nvngx.dll` can usually be used to load in our tweaks, instead of needing to rename the DLL per-game.
+
+If you find a game listed here doesn't work on 0.200+ please let me know on the issues page!
+
 - Dying Light 2
 - Shadow of the Tomb Raider
 - Judgment
