@@ -9,7 +9,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 
 ---
 ### Titles reported to work with ForceDLAA
-**Note**: games in this section were mostly tested with DLSSTweaks **0.123.XX**.  
+**Note**: games in this section were mostly tested with DLSSTweaks _0.123_.  
 0.200 changed a lot of how DLSSTweaks works though, one major change is that `nvngx.dll` can usually be used to load in our tweaks, instead of needing to rename the DLL per-game.
 
 If you find a game listed here doesn't work on 0.200+ please let me know on the issues page!
