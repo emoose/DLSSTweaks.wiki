@@ -12,7 +12,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 **Note**: games in this section were mostly tested with DLSSTweaks _0.123_.  
 0.200 changed a lot of how DLSSTweaks works though, one major change is that `nvngx.dll` can usually be used to load in our tweaks now, instead of needing to rename the DLL per-game.
 
-If you find a game listed here doesn't work on 0.200+ please let me know on the issues page!
+If you try a game listed here on 0.200 please let us know the results, so we can add them to the [0.200-specific](https://github.com/emoose/DLSSTweaks/wiki/Games) page.
 
 - Dying Light 2
 - Shadow of the Tomb Raider
