@@ -10,7 +10,8 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 ---
 ### Titles reported to work with ForceDLAA
 **Note**: only games that have been tested with the 0.200+ versions are listed on this page.
-For games tested on 0.123.x check https://github.com/emoose/DLSSTweaks/wiki/Games-(0.123.x)
+
+For games tested on the previous 0.123.x releases check https://github.com/emoose/DLSSTweaks/wiki/Games-(0.123.x)
 
 If you find a game listed here doesn't work on 0.200+ please let me know on the issues page!
 
