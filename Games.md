@@ -15,8 +15,8 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 ---
 ### Titles reported to work with DLSSTweaks
 
-- Witcher 3
-- Cyberpunk 2077
+- Witcher 3 ([NexusMods page](https://www.nexusmods.com/witcher3/mods/7925))
+- Cyberpunk 2077 ([NexusMods page](https://www.nexusmods.com/cyberpunk2077/mods/7415))
 - Ghostrunner ([#47](https://github.com/emoose/DLSSTweaks/issues/47)) (UE4)
 - Skyrim Upscaler
 - REFramework pd-upscaler branch
