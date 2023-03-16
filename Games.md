@@ -17,7 +17,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 
 - Witcher 3
 - Cyberpunk 2077
-- Ghostrunner ([#47](https://github.com/emoose/DLSSTweaks/issues/47))
+- Ghostrunner ([#47](https://github.com/emoose/DLSSTweaks/issues/47)) (UE4)
 - Skyrim Upscaler
 - REFramework pd-upscaler branch
 
