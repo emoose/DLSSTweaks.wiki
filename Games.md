@@ -18,6 +18,8 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 - Witcher 3
 - Cyberpunk 2077
 - Ghostrunner ([#47](https://github.com/emoose/DLSSTweaks/issues/47))
+- Skyrim Upscaler
+- REFramework pd-upscaler branch
 
 UE4 games usually include two EXEs, one for the main game, and one that simply launches the main game - the DLL usually needs to be placed next to main game EXE. (normally found inside a `[gameName]\Binaries\Win64\` folder)
 
@@ -32,6 +34,5 @@ If you find a working game that isn't listed here, or a game listed here that no
 - Minecraft Bedrock Edition (DLAA causes screen cut in half, WinStore game so dlsstweaks.log file likely won't be created, can check if it's loaded by toggling the `OverrideDlssHud` setting)
 - Crysis 3 Remastered (works with 0.99 scale, but 1.00 causes render issues)
 - Monster Hunter Rise (game has native DLAA option, but forcing with ForceDLAA causes issues - the rest of DLSSTweaks tweaks should be fine)
-- Skyrim Upscaler (has issues with loading alternate nvngx.dll files, unsure about other methods, more info at https://github.com/emoose/DLSSTweaks/issues/44#issuecomment-1468518380)
 
 Scaling & DLSS3.1 preset overrides may still work fine in the titles above.
