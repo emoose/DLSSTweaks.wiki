@@ -13,7 +13,7 @@ However some titles are known to have issues with ForceDLAA, lists of titles tha
 The way the hook works is similar to how some game cheats modify games, it's very likely to be picked up by most anti-cheats.
 
 ---
-### Titles reported to work with ForceDLAA
+### Titles reported to work with DLSSTweaks
 
 - Witcher 3
 - Cyberpunk 2077
