@@ -1,3 +1,8 @@
+**Note**: only games that have been tested with the 0.200+ versions are listed on this page.  
+For games tested on the previous 0.123.x releases check https://github.com/emoose/DLSSTweaks/wiki/Games-(0.123.x)
+
+---
+
 DLSSTweaks should work fine with the majority of games that support DLSS2+, as long as our DLL is being loaded in (should see a dlsstweaks.log file being created) then in most cases the quality level & preset tweaks should work fine.
 
 (if it doesn't appear to load in you can try renaming our DLL to one of the names mentioned in the INI, if it still doesn't work with any of those, please let me know in the issues section!)
@@ -9,11 +14,6 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 
 ---
 ### Titles reported to work with ForceDLAA
-**Note**: only games that have been tested with the 0.200+ versions are listed on this page.
-
-For games tested on the previous 0.123.x releases check https://github.com/emoose/DLSSTweaks/wiki/Games-(0.123.x)
-
-If you find a game listed here doesn't work on 0.200+ please let me know on the issues page!
 
 - Witcher 3
 - Cyberpunk 2077
