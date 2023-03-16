@@ -16,7 +16,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 ### Titles reported to work with DLSSTweaks
 
 - Cyberpunk 2077 ([NexusMods page](https://www.nexusmods.com/cyberpunk2077/mods/7415))
-- Dead Space (2021) ([#48](https://github.com/emoose/DLSSTweaks/issues/48)
+- Dead Space (2021) ([#48](https://github.com/emoose/DLSSTweaks/issues/48))
 - Ghostrunner ([#47](https://github.com/emoose/DLSSTweaks/issues/47)) (UE4)
 - REFramework `pd-upscaler` branch
 - Skyrim Upscaler
