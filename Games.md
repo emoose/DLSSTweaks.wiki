@@ -13,7 +13,7 @@ However some titles are known to have issues with ForceDLAA, lists of titles tha
 The way the hook works is similar to how some game cheats modify games, it's very likely to be picked up by most anti-cheats.
 
 ---
-### Titles reported to work with DLSSTweaks
+### Titles reported to work with DLSSTweaks 0.200+
 
 - Atomic Heart (UE4)
 - Cyberpunk 2077 ([NexusMods page](https://www.nexusmods.com/cyberpunk2077/mods/7415))
