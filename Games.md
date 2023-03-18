@@ -40,3 +40,5 @@ If you find a working game that isn't listed here, or a game listed here that no
 - Monster Hunter Rise (game has native DLAA option, but forcing with ForceDLAA causes issues - the rest of DLSSTweaks tweaks should be fine)
 
 Scaling & DLSS3.1 preset overrides may still work fine in the titles above.
+
+The `ResolutionOffset` setting might also be able to help with these titles too, would appreciate any feedback from anyone that tries it!
