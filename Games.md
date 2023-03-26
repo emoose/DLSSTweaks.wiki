@@ -31,7 +31,7 @@ UE4 games usually include two EXEs, one for the main game, and one that simply l
 Some titles listed here might already have native DLAA support, but you can still tweak scaling ratios/DLSS3.1 presets for those using DLSSTweaks.
 
 Most of the titles listed here come from user reports, and support may regress between different DLSSTweaks versions.  
-If you find a working game that isn't listed here, or a game listed here that no longer appears to work, please let us know on the [issue tracker](https://github.com/emoose/DLSSTweaks/issues)!
+If you find a game listed here that no longer appears to work, or a working game that isn't listed here, please let us know on the [issue tracker](https://github.com/emoose/DLSSTweaks/issues)!
 
 ---
 ### Titles that may have issues with DLAA
