@@ -3,11 +3,11 @@ For games tested on the previous 0.123.x releases check https://github.com/emoos
 
 ---
 
-DLSSTweaks should work fine with the majority of games that support DLSS2+, as long as our DLL is being loaded in (should see a dlsstweaks.log file being created) then in most cases the quality level & preset tweaks should work fine.
+DLSSTweaks should work fine with the majority of games that support DLSS2+, as long as our DLL is being loaded in (should see a dlsstweaks.log file being created) then usually the quality level & preset tweaks should work fine.
 
-(if it doesn't appear to load in you can try renaming our DLL to one of the names mentioned in the INI, if it still doesn't work with any of those, please let me know in the issues section!)
+If it doesn't appear to load in you can try renaming our DLL to one of the names mentioned in the INI, if it still doesn't work with any of those, please let me know in the issues section!
 
-However some titles are known to have issues with ForceDLAA, lists of titles that users have reported ForceDLAA working or not are below, if you try a game that isn't mentioned here please let me know the results in the issues section and I'll keep the list updated.
+Some titles are known to have issues with ForceDLAA however, lists of titles that users have reported ForceDLAA working or not are below, if you try a game that isn't mentioned here please let me know the results in the issues section and I'll keep the list updated.
 
 **NOT RECOMMENDED FOR ONLINE GAMES**  
 The way the hook works is similar to how some game cheats modify games, it's very likely to be picked up by most anti-cheats.
