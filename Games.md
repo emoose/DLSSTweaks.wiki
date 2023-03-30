@@ -16,6 +16,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 ### Titles reported to work with DLSSTweaks 0.200+
 
 - Atomic Heart (UE4) ([NexusMods page](https://www.nexusmods.com/atomicheart/mods/31))
+- Call of Duty Modern Warfare II (DLSS can be updated using `OverrideDlssDll`)
 - Cyberpunk 2077 ([NexusMods page](https://www.nexusmods.com/cyberpunk2077/mods/7415))
 - Dead Space (2021) ([#48](https://github.com/emoose/DLSSTweaks/issues/48))
 - Ghostrunner (UE4) ([#47](https://github.com/emoose/DLSSTweaks/issues/47))
