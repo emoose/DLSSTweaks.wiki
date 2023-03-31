@@ -14,4 +14,4 @@ Not everyone is going to bother with all that though, so to be extra safe hashes
 This way you can be assured the file you have is genuine, with the only risk being if someone was able to get into my 2FA-protected github and change out the hashes there.
 
 In future I'd like to get hold of a proper code-signing certificate, but the pricing for those is pretty out of my reach right now.  
-If any holder of a code-signing cert is willing to sign my DLLs for me I'd be very happy to use that arrangement though, please contact me at abc (at) cock (dot) li.
+If any holder of a code-signing cert is willing to sign my DLLs for me I'd be very thankful, please contact me at abc (at) cock (dot) li.
