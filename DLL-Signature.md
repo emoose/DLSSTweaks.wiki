@@ -2,7 +2,7 @@ DLSSTweaks 0.200.5 and newer are **now signed with a self-signed certificate**, 
 
 However as this is self-signed, Windows will give a warning in that dialog about the certificate not being trusted, this isn't too much to worry about though since the DLL should still load into your games fine.
 
-If you see the text "**This digital signature is not valid**" then that is cause for concern however, and you should delete that file and redownload it from another source.
+If you see the text "**This digital signature is not valid**", or if the "Digital Signatures" tab doesn't appear, that is cause for concern, and you should delete that file and redownload it from another source.
 
 One main issue is that being self-signed, it would be very easy for someone else to create their own identical self-signed cert under the same name and then sign it themselves.  
 You can check the thumbprint of the certificate used to sign the DLL by going to Properties > Digital Signatures > Click **github.com/emoose** > Details > View Certificate > Details > Thumbprint.
