@@ -12,8 +12,8 @@ One main issue is that being self-signed, it would be very easy for someone else
 You can check the thumbprint of the certificate used to sign the DLL by going to Properties > Digital Signatures > Click **github.com/emoose** > Details > View Certificate > Details > Thumbprint, then compare that with the thumbprint listed above.
 
 Not everyone is going to bother with all that though, so to be extra safe hashes of each release are now provided on the github release page.  
-(you can use a tool like the excellent [HashTab](https://www.majorgeeks.com/files/details/hashtab.html) or command-line tools like sha256sum to calculate the hash pretty easily)  
-You can use the listed hashes to make sure the file you downloaded is genuine.
+(a tool like the excellent [HashTab](https://www.majorgeeks.com/files/details/hashtab.html) or command-line tools like sha256sum can calculate the hash for you pretty easily)  
+You can use the listed hashes to help make sure the file you downloaded is genuine.
 
 In future I'd like to get hold of a proper code-signing certificate, but the pricing for those is pretty out of my reach right now.  
 If any holder of a code-signing cert is willing to sign my DLLs for me I'd be very thankful (if desired you can build it yourself to be sure there's no malware etc), please contact me at abc (at) cock (dot) li.
