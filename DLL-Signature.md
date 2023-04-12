@@ -8,8 +8,8 @@ However as this is self-signed, Windows will give a warning in that dialog about
 
 If you see the text "**This digital signature is not valid**", or if the "Digital Signatures" tab doesn't appear, that is cause for concern, and you should delete that file and redownload it from another source.
 
-One main issue is that being self-signed, it would be very easy for someone else to create their own identical self-signed cert under the same name and then sign it themselves.  
-You can check the thumbprint of the certificate used to sign the DLL by going to Properties > Digital Signatures > Click **github.com/emoose** > Details > View Certificate > Details > Thumbprint, then compare that with the thumbprint listed above.
+One main issue is that being self-signed, it would be very easy for someone else to create their own identical self-signed certificate under the same name and then sign it themselves...  
+You can confirm if the certificate is genuine by checking the thumbprint of it, just go to DLL Properties > Digital Signatures > Click **github.com/emoose** > Details > View Certificate > Details > Thumbprint, then compare that with the thumbprint listed above.
 
 Not everyone is going to bother with all that though, so to be extra safe hashes of each release are now provided on the github release page.  
 (a tool like the excellent [HashTab](https://www.majorgeeks.com/files/details/hashtab.html) or command-line tools like sha256sum can calculate the hash for you pretty easily)  
