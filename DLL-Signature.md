@@ -12,7 +12,7 @@ One main issue is that being self-signed, it would be very easy for someone else
 You can confirm if the certificate is genuine by checking the thumbprint of it, just go to DLL Properties > Digital Signatures > Click **github.com/emoose** > Details > View Certificate > Details > Thumbprint, then compare that with the thumbprint listed above.
 
 Not everyone is going to bother with all that though, so to be extra safe hashes of each release are now provided on the github release page.  
-(a tool like the excellent [HashTab](https://www.majorgeeks.com/files/details/hashtab.html) or command-line tools like sha256sum can calculate the hash for you pretty easily)  
+(a tool like the excellent [OpenHashTab](https://github.com/namazso/OpenHashTab) or command-line tools like sha256sum can calculate the hash for you pretty easily)  
 You can use the listed hashes to help make sure the file you downloaded is genuine.
 
 In future I'd like to get hold of a proper code-signing certificate, but the pricing for those is pretty out of my reach right now.  
