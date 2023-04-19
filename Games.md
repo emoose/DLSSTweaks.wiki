@@ -20,6 +20,7 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 - Cyberpunk 2077 ([NexusMods page](https://www.nexusmods.com/cyberpunk2077/mods/7415))
 - Dead Space (2021) ([#48](https://github.com/emoose/DLSSTweaks/issues/48))
 - Ghostrunner (UE4) ([#47](https://github.com/emoose/DLSSTweaks/issues/47))
+- Ghostwire: Tokyo (UE4)
 - High on Life (UE4) ([#64](https://github.com/emoose/DLSSTweaks/issues/64), supports `UltraQuality` setting)
 - Hogwarts Legacy (UE4) (supports `UltraQuality` setting)
 - The Last of Us - Part I ([NexusMods page](https://www.nexusmods.com/thelastofuspart1/mods/9))
