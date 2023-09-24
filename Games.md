@@ -15,20 +15,21 @@ The way the hook works is similar to how some game cheats modify games, it's ver
 ---
 ### Titles reported to work with DLSSTweaks 0.200+
 
-- Atomic Heart (UE4) ([NexusMods page](https://www.nexusmods.com/atomicheart/mods/31))
+- Atomic Heart (UE4) ([NexusMods](https://www.nexusmods.com/atomicheart/mods/31))
 - Call of Duty Modern Warfare II (DLSS can be updated using `OverrideDlssDll` / `DLLPathOverrides`)
-- Cyberpunk 2077 ([NexusMods page](https://www.nexusmods.com/cyberpunk2077/mods/7415))
+- Cyberpunk 2077 ([NexusMods](https://www.nexusmods.com/cyberpunk2077/mods/7415))
 - Dead Space (2021) ([#48](https://github.com/emoose/DLSSTweaks/issues/48))
 - Ghostrunner (UE4) ([#47](https://github.com/emoose/DLSSTweaks/issues/47))
 - Ghostwire: Tokyo (UE4)
 - High on Life (UE4) ([#64](https://github.com/emoose/DLSSTweaks/issues/64), supports `UltraQuality` setting)
 - Hogwarts Legacy (UE4) (supports `UltraQuality` setting)
-- The Last of Us - Part I ([NexusMods page](https://www.nexusmods.com/thelastofuspart1/mods/9))
+- The Last of Us - Part I ([NexusMods](https://www.nexusmods.com/thelastofuspart1/mods/9))
+- Lies of P (UE4) ([NexusMods](https://www.nexusmods.com/liesofp/mods/15))
 - Like a Dragon: Ishin! (UE4) ([#64](https://github.com/emoose/DLSSTweaks/issues/64), supports `UltraQuality` setting)
-- Red Dead Redemption 2 ([NexusMods page](https://www.nexusmods.com/reddeadredemption2/mods/2072)) (rename to xinput9_1_0.dll, supports `UltraQuality` setting)
+- Red Dead Redemption 2 ([NexusMods](https://www.nexusmods.com/reddeadredemption2/mods/2072)) (rename to xinput9_1_0.dll, supports `UltraQuality` setting)
 - REFramework `pd-upscaler` branch
 - Skyrim Upscaler
-- Witcher 3 ([NexusMods page](https://www.nexusmods.com/witcher3/mods/7925))
+- Witcher 3 ([NexusMods](https://www.nexusmods.com/witcher3/mods/7925))
 - [prboom-rt](https://github.com/sultim-t/prboom-plus-rt/releases), [quake-rt](https://github.com/sultim-t/vkquake-rt/releases) & [hl1-rt](https://github.com/sultim-t/xash-rt/releases) (requires `RayTracedGL1-DLSS` to be setup first, use `nvngx.dll` or `winmm.dll`)
 
 UE4 games usually include two EXEs, one for the main game, and one that simply launches the main game - the DLL usually needs to be placed next to main game EXE. (normally found inside a `[gameName]\Binaries\Win64\` folder)
